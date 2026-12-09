@@ -226,10 +226,10 @@ export const portfolioData: PortfolioData = {
       ],
       technologies: ['Node.js', 'Express.js', 'MongoDB', 'EJS', 'JavaScript'],
       links: {
-        liveDemoUrl: '',
+        liveDemoUrl: 'https://dummyjson-clone-alpha.vercel.app/',
         frontendRepoUrl: '',
         backendRepoUrl: '',
-        repoUrl: '',
+        repoUrl: 'https://github.com/LaraibZia16/dummyjson-clone.git',
       },
       screenshot: {
         url: '',
